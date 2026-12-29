@@ -5,6 +5,9 @@ on:
     branches: [main, master]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-apk:
     runs-on: ubuntu-latest
@@ -54,3 +57,15 @@ jobs:
           name: InkRead-Android-APK
           path: release-apk/InkRead-v1.0.0.apk
           retention-days: 30
+
+      - name: Publish direct-download Release APK
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            gh release upload v1.0.0 release-apk/InkRead-v1.0.0.apk --clobber
+          else
+            gh release create v1.0.0 release-apk/InkRead-v1.0.0.apk \
+              --title "墨阅 InkRead v1.0.0" \
+              --notes "纯本地离线全格式安卓小说阅读器（支持 TXT/EPUB/MOBI/AZW3/FB2/PDF/DOCX/UMD/PDB/RTF/MD/HTML/CBZ/ZIP 等 20+ 格式）。"
+          fi
