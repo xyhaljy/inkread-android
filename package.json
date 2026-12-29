@@ -1,0 +1,43 @@
+{
+  "name": "inkread-android",
+  "private": true,
+  "version": "1.0.0",
+  "description": "墨阅 InkRead - 纯本地离线全格式安卓小说阅读器",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:open": "npx cap open android",
+    "test:decoders": "tsx scripts/test-decoders.ts"
+  },
+  "dependencies": {
+    "@capacitor/app": "^7.0.1",
+    "@capacitor/core": "^7.2.0",
+    "@capacitor/filesystem": "^7.1.2",
+    "@capacitor/haptics": "^7.0.1",
+    "@capacitor/status-bar": "^7.0.1",
+    "fflate": "^0.8.2",
+    "idb": "^8.0.2",
+    "jschardet": "^3.1.4",
+    "lucide-react": "^0.487.0",
+    "mammoth": "^1.9.0",
+    "opencc-js": "^1.0.5",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/cli": "^7.2.0",
+    "@tailwindcss/vite": "^4.0.17",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.4"
+  }
+}

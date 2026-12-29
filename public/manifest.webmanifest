@@ -1,0 +1,18 @@
+{
+  "name": "墨阅 InkRead · 全格式离线小说阅读器",
+  "short_name": "墨阅",
+  "description": "界面简洁、功能齐全的纯本地离线全格式小说阅读器",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF8F1",
+  "theme_color": "#FBF8F1",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

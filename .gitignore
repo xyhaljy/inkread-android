@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs (rebuilt cleanly during CI via npm run cap:sync)
+dist/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+*.iml
+*.apk
+*.aab
+*.log
